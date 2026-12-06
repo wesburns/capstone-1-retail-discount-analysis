@@ -3,6 +3,8 @@
 **Tools:** Excel (statistical tests), Tableau Public
 **Story:** [View the Tableau story](https://public.tableau.com/app/profile/wes.burns/viz/RetailPricingAnalysisCapstone1/RetailPricingAnalysis)
 
+<img width="1099" height="509" alt="Capstone SS" src="https://github.com/user-attachments/assets/0eacdfa3-1203-42c3-944a-72662b52d6b3" />
+
 ## Business question
 Over 2022 and 2023, a five-store retailer gave away **$55.2 million in discounts**, about 10% of $549.5 million in gross sales. Is the discount strategy paying for itself?
 
@@ -21,6 +23,9 @@ Over 2022 and 2023, a five-store retailer gave away **$55.2 million in discounts
    - Pricing below competitors sells more units (regression)
    - Some categories are more price sensitive than others (price elasticity)
 3. Presented the results as a plain-language Tableau story for a non-technical audience
+
+<img width="687" height="511" alt="Capstone Issue Tree" src="https://github.com/user-attachments/assets/b32cbe88-a1a8-4aa9-a220-15933cc33f91" />
+
 
 ## Key findings
 - **Discounts did not lift sales.** Units stayed flat from 0% to 20% off while revenue per sale fell about 19%.
